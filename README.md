@@ -2,6 +2,9 @@
 
 **Scaler × Wispr Flow Hackathon ("India Runs on Voice") — Small Business Track**
 
+- **Live Demo:** https://munimflow.vercel.app/
+- **GitHub Repository:** https://github.com/darshilvaid101-stack/munimflow
+
 MunimFlow turns messy, code-switched Indian wholesale speech (Hinglish, Devanagari Hindi, or English) into audited GST invoices, Credit Notes, live stock/credit/margin checks, TallyPrime XML vouchers, GSTR-1 filings, and WhatsApp + UPI payment links in seconds.
 
 ---
@@ -9,7 +12,7 @@ MunimFlow turns messy, code-switched Indian wholesale speech (Hinglish, Devanaga
 ## One-Command Docker Quickstart (Zero API Keys / No `.env` Required)
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/darshilvaid101-stack/munimflow.git
 cd munimflow
 docker compose up --build
 ```
